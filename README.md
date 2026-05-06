@@ -103,10 +103,20 @@ Script này sẽ tự động:
 ## 📸 Hình ảnh minh họa
 
 ### ✅ Phân loại hoa quả bằng AI
-Hệ thống tự động nhận dạng loại quả như: **cam**, **táo**, **chuối**... và đưa ra lời khuyên bảo quản dựa trên AI Gemini.
+Hệ thống sử dụng mô hình AI Roboflow để tự động nhận dạng loại quả và trạng thái chín (Ripe/Unripe). Sau đó, Google Gemini sẽ đưa ra lời khuyên bảo quản chi tiết.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9669de90-c8d1-4370-bad7-421f63f79ee6" width="400" alt="Nhận diện Chuối">
+  <img src="https://github.com/user-attachments/assets/b5891e2f-0d2c-4ccd-8b3c-b8895f945861" width="400" alt="Nhận diện Táo">
+</div>
 
 ### ✅ Quản lý bằng Blockchain
-Mỗi lô hoa quả sau khi phân loại sẽ được ghi nhận lên Blockchain để đảm bảo tính **minh bạch** và **bất biến**.
+Mỗi lô hoa quả sau khi phân loại sẽ được ghi nhận lên Blockchain để đảm bảo tính **minh bạch** và **bất biến**. Người dùng có thể kiểm tra lịch sử trạng thái của sản phẩm qua các Transaction Hash.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/817c3088-3979-4729-a5ab-33095067239c" width="800" alt="Blockchain Tracking">
+</div>
+
 
 ---
 
