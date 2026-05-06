@@ -168,7 +168,7 @@ const validRoles = [
 let CONTRACT_ADDRESS = "";
 let GOVERNMENT_REGULATOR_ADDRESS = "";
 try {
-  const contractAddressesPath = "D:/fruit-supply-chain/contract-addresses.json";
+  const contractAddressesPath = path.join(__dirname, "contract-addresses.json");
   if (fs.existsSync(contractAddressesPath)) {
     const contractAddresses = JSON.parse(fs.readFileSync(contractAddressesPath, "utf8"));
     CONTRACT_ADDRESS = contractAddresses.FruitSupplyChain;
@@ -645,7 +645,7 @@ app.get("/stats", checkAuth, checkRole(["Admin"]), async (req, res) => {
 // ==== API TRẢ VỀ ĐỊA CHỈ HỢP ĐỒNG ====
 app.get("/contract-address", (req, res) => {
   try {
-    const contractAddressPath = "D:/fruit-supply-chain/contract-address.txt";
+    const contractAddressPath = path.join(__dirname, "contract-address.txt");
     if (!fs.existsSync(contractAddressPath)) {
       throw new Error(
         `File contract-address.txt không tồn tại tại đường dẫn: ${contractAddressPath}`

@@ -1,1 +1,8 @@
 node_modules/
+.env
+fruit-supply-chain-frontend/.env
+artifacts/
+cache/
+contract-address.txt
+contract-addresses.json
+seed_users.js

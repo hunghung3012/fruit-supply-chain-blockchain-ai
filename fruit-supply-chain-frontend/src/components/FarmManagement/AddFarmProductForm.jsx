@@ -175,7 +175,10 @@ const useImagePrediction = () => {
       const roboflowResponse = await axios({
         method: "POST",
         url: config.endpoint,
-        params: { api_key: process.env.REACT_APP_ROBOFLOW_API_KEY },
+        params: { 
+          api_key: process.env.REACT_APP_ROBOFLOW_API_KEY,
+          confidence: 10 // Giảm mức độ tin cậy xuống 10% để dễ nhận diện hơn
+        },
         data: base64Image,
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
       });

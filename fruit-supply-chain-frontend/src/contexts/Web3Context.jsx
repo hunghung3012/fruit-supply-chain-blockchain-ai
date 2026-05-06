@@ -42,16 +42,17 @@ export const Web3Provider = ({ children }) => {
         throw new Error("MetaMask không được cài đặt!");
       }
 
+      const accounts = await window.ethereum.request({
+        method: "eth_requestAccounts",
+      });
+      const account = accounts[0];
+
       const web3 = new Web3(window.ethereum);
       console.log("Đã khởi tạo Provider");
 
       const chainId = await web3.eth.getChainId();
       console.log("Chain ID:", chainId);
 
-      const accounts = await window.ethereum.request({
-        method: "eth_requestAccounts",
-      });
-      const account = accounts[0];
 
       const contractAddresses = await fetch(
         "http://localhost:3000/contract-address"
